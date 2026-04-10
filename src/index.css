@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-futuristic-bg: #050505;
+  --color-accent-pink: #ff007a;
+  --color-accent-blue: #00f0ff;
+  --color-accent-purple: #bc00ff;
+}
+
+body {
+  background-color: var(--color-futuristic-bg);
+  color: white;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+.glow-pink {
+  box-shadow: 0 0 20px var(--color-accent-pink), 0 0 40px var(--color-accent-pink);
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px var(--color-accent-blue), 0 0 40px var(--color-accent-blue);
+}
+
+.glow-purple {
+  box-shadow: 0 0 20px var(--color-accent-purple), 0 0 40px var(--color-accent-purple);
+}
+
+@keyframes pulse-glow {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.05); opacity: 1; }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s infinite ease-in-out;
+}
